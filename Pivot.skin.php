@@ -2,6 +2,7 @@
 
 use MediaWiki\Linker\Linker;
 use MediaWiki\MediaWikiServices;
+use MediaWiki\Parser\Sanitizer;
 use MediaWiki\Skin\BaseTemplate;
 
 /**
