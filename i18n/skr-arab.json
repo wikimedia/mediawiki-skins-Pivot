@@ -1,9 +1,12 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"pivot-desc": "موبائل سکن جیہڑی کہیں وی سائز دی سکرین تے بغیر رکاوٹ \"Pivots\" تھیندی ہے۔",
+	"pivot-browsermsg": "Internet Explorer دے ایں ورژن وچ متوقع وانگوں کائنی ݙس سڳدا۔ اساں سفارش کریندے ہیں جو تساں Internet Explorer دے نویں ورژن تے اپ گریڈ کرو یا Firefox یا Chrome ورگے براؤزر تے ونڄو۔",
 	"pivot-menutitle": "مینیو",
 	"pivot-personal-tools": "ذاتی اوزار"
 }
